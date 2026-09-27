@@ -1,3 +1,1 @@
-!bash
-
 node server.js
